@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="habittracker.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+
+    <header class="app-header">
+        <h1>Habit Tracker</h1>
+        <p>Build consistency, one day at a time.</p>
+    </header>
+
+    <!-- Main Grid Container (50/50 Split) -->
+    <main class="grid-container">
+        
+        <!-- Left Side: Add Habit Section -->
+        <section class="card left-card">
+            <h2>Add New Habit</h2>
+            <form id="add-habit-form">
+                <div class="form-group">
+                    <label for="habit-name">Habit Name</label>
+                    <input type="text" id="habit-name" name="habit-name" placeholder="e.g. Read 10 Pages, Exercise..." required>
+                </div>
+                <button type="submit" class="btn btn-primary">Add Habit</button>
+            </form>
+        </section>
+
+        <!-- Right Side: Habits Overview Section -->
+        <section class="card right-card">
+            <h2>Your Active Habits</h2>
+            
+            <!-- Quick List -->
+            <ul id="habit-list" class="habit-list"></ul>
+
+            <!-- Table View -->
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Habit Name</th>
+                            <th>Streak</th>
+                            <th>Last Done</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="habit-table-body"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="habittracker.js"></script>
+</body>
+</html>
